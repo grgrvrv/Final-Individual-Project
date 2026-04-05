@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moning Mao - Portfolio</title>
+    <style>
+        /* 基础样式与配色 */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; background-color: #f9f9f9; }
+        h1, h2, h3 { color: #2c3e50; }
+        a { color: #3498db; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        
+        /* 导航栏 */
+        nav { background: #2c3e50; color: #fff; padding: 1rem; position: sticky; top: 0; z-index: 100; text-align: center; }
+        nav a { color: #fff; margin: 0 15px; font-weight: bold; }
+        
+        /* 区块通用样式 */
+        section { padding: 4rem 2rem; max-width: 900px; margin: auto; background: #fff; margin-bottom: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        /* 首页标语 */
+        #home { text-align: center; background-color: #ecf0f1; padding: 6rem 2rem; }
+        .tags span { display: inline-block; background: #3498db; color: white; padding: 5px 10px; margin: 5px; border-radius: 15px; font-size: 0.9em; }
+        
+        /* 项目卡片 */
+        .project-card { border: 1px solid #ddd; padding: 1.5rem; margin-bottom: 1.5rem; border-radius: 5px; background: #fafafa; }
+        .project-card h3 { margin-top: 0; }
+        .project-detail { margin-bottom: 0.5rem; }
+        .project-detail strong { color: #2980b9; }
+        
+        /* 技能列表 */
+        .skills-grid { display: flex; justify-content: space-between; flex-wrap: wrap; }
+        .skill-category { width: 30%; min-width: 250px; }
+        
+        /* 按钮 */
+        .btn { display: inline-block; background: #2ecc71; color: white; padding: 10px 20px; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn:hover { background: #27ae60; text-decoration: none; }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .skill-category { width: 100%; margin-bottom: 1rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h1>Hi, I'm Moning Mao</h1>
+        <h2>Aspiring Data Scientist & AI Developer passionate about transforming complex data into actionable business insights.</h2>
+        <div class="tags">
+            <span>Data Analytics</span>
+            <span>Artificial Intelligence</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Tableau</span>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a Master of Research student in Advanced Data Science at Lingnan University with a solid foundation in Information and Computing Science. My academic and professional journey has equipped me with strong analytical skills and practical experience in AI algorithms, ETL development, and data visualization. I thrive in high-pressure environments, value cross-functional collaboration, and consistently aim to bridge the gap between technical data engineering and strategic business decision-making.</p>
+        
+        <h3>Education</h3>
+        <ul>
+            <li><strong>Lingnan University (Hong Kong)</strong> — MRes in Advanced Data Science (AI & Big Data) | Expected Graduation: Dec 2026 | GPA: 3.53</li>
+            <li><strong>Xiangtan University</strong> — BSc in Information and Computing Science | Graduated: Jun 2025</li>
+        </ul>
+
+        <h3>Strengths & Focus Areas</h3>
+        <ul>
+            <li><strong>End-to-End Data Pipeline:</strong> Skilled in data cleaning, SQL database architecture design, and automated ETL processing.</li>
+            <li><strong>Algorithm Optimization & Development:</strong> Experience in Python and C/C++ programming to develop efficiency-boosting tools and solve engineering bottlenecks.</li>
+            <li><strong>Data Storytelling:</strong> Proficient in translating massive raw datasets into intuitive visual dashboards (Tableau) to guide business strategy.</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>SQL (MySQL)</li>
+                    <li>C / C++</li>
+                    <li>Data Cleansing & Preprocessing</li>
+                    <li>Algorithm Logic Design</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Business Skills</h3>
+                <ul>
+                    <li>Project Management & Leadership</li>
+                    <li>Business Problem Framing</li>
+                    <li>Data Visualization & Storytelling</li>
+                    <li>Automated Quality Control</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Certifications</h3>
+                <ul>
+                    <li>Tableau</li>
+                    <li>CET-6 / IELTS (6.5)</li>
+                    <li>National First-Class Athlete</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        
+        <div class="project-card">
+            <h3>Privacy-First Spatial Perception System <span>(Dec 2025 - May 2026)</span></h3>
+            <div class="project-detail"><strong>Problem:</strong> AIoT privacy-preserving sensors lacked high-quality training datasets and efficient annotation tools to accurately monitor human flow in public spaces without violating privacy.</div>
+            <div class="project-detail"><strong>Data:</strong> Large-scale real-time thermal sensor imaging data.</div>
+            <div class="project-detail"><strong>Approach:</strong> Conducted secondary code-level development on existing annotation software using Python, and designed automated algorithms to evaluate annotation accuracy.</div>
+            <div class="project-detail"><strong>Outcome/Impact:</strong> Significantly reduced manual operation costs, enhanced model performance by providing high-quality training data, and established an integrated "production-to-quality-check" software toolchain.</div>
+            <div class="project-detail"><strong>Your Contribution:</strong> Development Intern at Sense AI. Independently built the automated data accuracy analysis tool and integrated it seamlessly into the workflow.</div>
+            <a href="#" target="_blank">[Insert GitHub/Drive Link Here if available]</a>
+        </div>
+
+        <div class="project-card">
+            <h3>E-commerce Market Insights & Data Visualization <span>(Sep 2025 - Dec 2025)</span></h3>
+            <div class="project-detail"><strong>Problem:</strong> Needed to identify key bottlenecks causing business growth stagnation in a highly competitive e-commerce market.</div>
+            <div class="project-detail"><strong>Data:</strong> Massive e-commerce raw dataset containing transactional records and user behavior paths.</div>
+            <div class="project-detail"><strong>Approach:</strong> Executed structural data preprocessing and developed a multi-dimensional dashboard system using Tableau to translate complex metrics into a visual language.</div>
+            <div class="project-detail"><strong>Outcome/Impact:</strong> Successfully pinpointed critical issues hindering business growth and delivered highly actionable improvement strategies to stakeholders.</div>
+            <div class="project-detail"><strong>Your Contribution:</strong> Team Leader & Lead Data Visualizer. Managed project lifecycle, completed raw data cleaning, and independently designed all visual charts.</div>
+            <a href="#" target="_blank">[Insert GitHub/Drive Link Here if available]</a>
+        </div>
+        
+        <div class="project-card">
+            <h3>Real-Time On-Chain Data Analysis Platform <span>(Sep 2025 - Nov 2025)</span></h3>
+            <div class="project-detail"><strong>Problem:</strong> High-frequency trading and risk monitoring required a stable, consistent, and highly efficient database architecture to handle complex on-chain transaction data.</div>
+            <div class="project-detail"><strong>Data:</strong> High-volume, complex structural on-chain cryptocurrency transaction data.</div>
+            <div class="project-detail"><strong>Approach:</strong> Designed relational database schemas utilizing normalization theories, wrote automated ETL data loading scripts, and conducted deep comparative analysis between SQL and NoSQL.</div>
+            <div class="project-detail"><strong>Outcome/Impact:</strong> Deployed a reliable SQL database system as the core storage layer and produced a comprehensive technical report validating the architectural choices.</div>
+            <div class="project-detail"><strong>Your Contribution:</strong> Database Architect & ETL Developer. Built the SQL environment from scratch and automated the data ingestion pipelines.</div>
+            <a href="#" target="_blank">[Insert GitHub/Drive Link Here if available]</a>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>Resume / CV</h2>
+        <p>You can view my full experience, technical background, and education details in my resume below.</p>
+        <a href="https://drive.google.com/file/d/1VrKP6augrkKsQmcLbNIgO-HjZ512qY74/view?usp=drive_link" target="_blank" class="btn">View / Download Resume</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>I am currently based in Hong Kong and open to new opportunities in Data Analytics and AI. Feel free to reach out!</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:18510333713@163.com">18510333713@163.com</a></li>
+            <li><strong>Location:</strong> Tuen Mun District, Hong Kong</li>
+            <li><strong>LinkedIn:</strong> <a href="[Your LinkedIn URL]" target="_blank">linkedin.com/in/[YourName]</a></li>
+            <li><strong>GitHub:</strong> <a href="[Your GitHub URL]" target="_blank">github.com/[YourUsername]</a></li>
+        </ul>
+    </section>
+
+</body>
+</html>
